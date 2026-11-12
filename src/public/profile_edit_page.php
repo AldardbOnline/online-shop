@@ -3,7 +3,7 @@
     <p>Update your account information.</p>
     <hr>
 
-    <form action="profile_edit.php" method="POST">
+    <form action="/profile/edit" method="POST">
         <label for="name"><b>Name</b></label>
         <?php if (isset($errors['name'])): ?>
             <label class="error"><?php echo $errors['name']; ?></label>
@@ -34,7 +34,7 @@
     </form>
 
     <div class="container signin" style="margin-top: 16px;">
-        <p><a href="profile.php">Back to Profile</a></p>
+        <p><a href="/profile/edit">Back to Profile</a></p>
     </div>
 </div>
 

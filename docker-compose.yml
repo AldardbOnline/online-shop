@@ -10,7 +10,7 @@ services:
   php-fpm:
     build: docker/php
     volumes:
-      - ./src:/var/www/html
+      - ./src:/var/www/html/
 
   postgres_db:
     image: postgres:13

@@ -1,4 +1,4 @@
-<form action="handle_login.php" method="POST">
+<form action="/login" method="POST">
     <div class="container">
         <h1>Login</h1>
         <p>Please enter your credentials to sign in.</p>
@@ -20,7 +20,7 @@
     </div>
 
     <div class="container signin">
-        <p>Don't have an account? <a href="registration_form.php">Register</a>.</p>
+        <p>Don't have an account? <a href="/registration">Register</a>.</p>
     </div>
 </form>
 

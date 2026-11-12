@@ -11,7 +11,7 @@
 
     <hr>
 
-    <a href="profile_edit.php" class="registerbtn" style="display:block; text-align:center; text-decoration:none;">
+    <a href="/profile/edit" class="registerbtn" style="display:block; text-align:center; text-decoration:none;">
         Edit Profile
     </a>
 

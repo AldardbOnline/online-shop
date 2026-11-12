@@ -5,14 +5,14 @@ function validateRegistration(array $data): array
     $errors = [];
 
     $name = $data['name'] ?? '';
-    if (isset($name) == 0) {
+    if (strlen($name) == 0) {
         $errors['name'] = "Имя обязательно для заполнения";
-    } elseif (isset($name) < 2) {
+    } elseif (strlen($name) < 2) {
         $errors['name'] = "Имя должно содержать не менее 2 символов";
     }
 
     $email = $data['email'] ?? '';
-    if (isset($email) < 3) {
+    if (strlen($email) < 3) {
         $errors['email'] = "Email слишком короткий";
     } elseif (filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
         $errors['email'] = "Некорректный формат Email";
@@ -29,7 +29,7 @@ function validateRegistration(array $data): array
 
 
     $password = $data['psw'] ?? '';
-    if (isset($password) < 6) {
+    if (strlen($password) < 6) {
         $errors['psw'] = "Пароль должен содержать не менее 6 символов";
     }
 
@@ -65,15 +65,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && empty($errors)) {
         $stmt = $pdo->prepare("INSERT INTO users (name, email, password) VALUES (:name, :email, :password)");
         $stmt->execute(['name' => $name,'email' => $email, 'password' => $hashedPassword]);
 
-        $newUserId = $pdo->lastInsertId();
-
-        $stmt = $pdo->prepare("SELECT * FROM users WHERE id = :id");
-        $stmt->execute(['id' => $newUserId]);
-        $data = $stmt->fetch();
-
-        echo "Регистрация успешна!<br>";
-        echo "Имя: " . ($data['name']) . "<br>";
-        echo "Email: " . ($data['email']) . "<br>";
+        header('Location: /catalog');
+        exit;
     }
 }
 

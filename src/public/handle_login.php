@@ -41,7 +41,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $passwordDb = $user['password'];
             if (password_verify($password, $passwordDb)) {
                 $_SESSION['user_id'] = $user['id'];
-                header('Location: catalog.php');
+                header('Location: /catalog');
                 exit;
             } else {
                 $errors['email'] = "Email или пароль указаны неверно";
@@ -50,4 +50,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-require_once './login_form.php';
+require_once './login';
