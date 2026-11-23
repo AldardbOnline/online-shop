@@ -3,7 +3,7 @@
 session_start();
 
 if (!isset($_SESSION['user_id'])) {
-    header('Location: login_form.php');
+    header('Location: /login');
     exit;
 }
 

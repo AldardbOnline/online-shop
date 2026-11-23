@@ -1,4 +1,6 @@
 <?php
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
 
 $requestUri = $_SERVER['REQUEST_URI'];
 $requestMethod = $_SERVER['REQUEST_METHOD'];
@@ -31,7 +33,16 @@ if ($requestUri === '/registration') {
     }
 } elseif($requestUri === '/' || $requestUri === '/catalog') {
     require_once __DIR__ . '/catalog.php';
+} elseif ($requestUri === '/cart/add') {
+    if ($requestMethod === 'GET') {
+        require_once __DIR__ . '/add_product_form.php';
+    } elseif ($requestMethod === 'POST') {
+        require_once __DIR__ . '/handle_add_product.php';
+    }
+} elseif ($requestUri === '/cart') {
+    require_once __DIR__ . '/cart.php';
 } else {
     http_response_code(404);
     require_once __DIR__ . '/404.php';
 }
+

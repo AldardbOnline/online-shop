@@ -1,6 +1,11 @@
 <div class="container">
-    <a href="/profile">Мой профиль</a>
-    <h3>Catalog</h3>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h3>Catalog</h3>
+        <div>
+            <a href="/profile" style="margin-right: 15px; text-decoration: none; color: #333;">Мой профиль</a>
+            <a href="/cart" style="font-weight: bold; color: #04AA6D; text-decoration: none;">🛒 Моя корзина</a>
+            </div>
+        </div>
     <div class="card-deck">
         <?php foreach ($products as $product) : ?>
             <div class="card text-center">
