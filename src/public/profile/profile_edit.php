@@ -81,7 +81,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 'id' => $_SESSION['user_id']
             ]);
         }
-
         header('Location: /profile/edit');
         exit;
     }
@@ -91,4 +90,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $user['email'] = $email;
 }
 
-require_once './profile_edit_page.php';
+require_once './profile/profile_edit_page.php';

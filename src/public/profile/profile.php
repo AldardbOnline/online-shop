@@ -19,4 +19,4 @@ if (!$user) {
     exit;
 }
 
-require_once './profile_page.php';
+require_once './profile/profile_page.php';

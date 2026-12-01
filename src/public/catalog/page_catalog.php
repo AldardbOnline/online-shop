@@ -3,7 +3,7 @@
         <h3>Catalog</h3>
         <div>
             <a href="/profile" style="margin-right: 15px; text-decoration: none; color: #333;">Мой профиль</a>
-            <a href="/cart" style="font-weight: bold; color: #04AA6D; text-decoration: none;">🛒 Моя корзина</a>
+            <a href="/cart" style="font-weight: bold; color: #04AA6D; text-decoration: none;">Моя корзина</a>
             </div>
         </div>
     <div class="card-deck">
