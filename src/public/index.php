@@ -27,9 +27,9 @@ if ($requestUri === '/registration') {
     }
 } elseif ($requestUri === '/profile/edit') {
     if ($requestMethod === 'GET') {
-        require_once __DIR__ . '/profile/profile_edit.php';
+        require_once __DIR__ . '/editProfile/profile_edit.php';
     } elseif ($requestMethod === 'POST') {
-        require_once __DIR__ . '/profile/profile_edit.php';
+        require_once __DIR__ . '/editProfile/profile_edit.php';
     }
 } elseif($requestUri === '/' || $requestUri === '/catalog') {
     require_once __DIR__ . '/catalog/catalog.php';

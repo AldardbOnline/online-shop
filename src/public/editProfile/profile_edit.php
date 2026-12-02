@@ -90,4 +90,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $user['email'] = $email;
 }
 
-require_once './profile/profile_edit_page.php';
+require_once './editProfile/profile_edit_page.php';
